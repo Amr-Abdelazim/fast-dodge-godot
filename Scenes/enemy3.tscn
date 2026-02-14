@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bqohuxaf3mn7h"]
+
+[ext_resource type="Script" uid="uid://cky2hun8lwm68" path="res://Scripts/enemy.gd" id="1_t205n"]
+[ext_resource type="Texture2D" uid="uid://n0vlss5nu6xf" path="res://assets/2D_Space_Shooter_3.0_Free_1.3/Export/Base/Small/Enemy_4_A_Small.png" id="2_g2rsm"]
+[ext_resource type="PackedScene" uid="uid://b4yis28bp7vui" path="res://Scenes/Effects/enemyDeathEffect.tscn" id="2_mdfa3"]
+[ext_resource type="Shader" uid="uid://dwyi2ta0o3xwl" path="res://Scenes/enemy3.gdshader" id="3_mdfa3"]
+[ext_resource type="PackedScene" uid="uid://d0c0nge2h8lt2" path="res://Scenes/BlueCoin.tscn" id="4_hu0fg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hu0fg"]
+shader = ExtResource("3_mdfa3")
+shader_parameter/flash_amount = 0.0
+
+[sub_resource type="Shader" id="Shader_g2rsm"]
+code = "shader_type canvas_item;
+
+uniform float flash_amount : hint_range(0.0, 1.0);
+
+void fragment() {
+    vec4 tex = texture(TEXTURE, UV);
+    vec4 white = vec4(1.0);
+    COLOR = mix(tex, white, flash_amount) * tex.a;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mdfa3"]
+shader = SubResource("Shader_g2rsm")
+shader_parameter/flash_amount = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mdfa3"]
+
+[node name="Area2D" type="Area2D" unique_id=2117570469 groups=["enemy"]]
+material = SubResource("ShaderMaterial_hu0fg")
+script = ExtResource("1_t205n")
+DeathEffect = ExtResource("2_mdfa3")
+Coin = ExtResource("4_hu0fg")
+score_value = 50
+health = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1337466301]
+material = SubResource("ShaderMaterial_mdfa3")
+scale = Vector2(1.3239641, 1.2582179)
+texture = ExtResource("2_g2rsm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1774067925]
+scale = Vector2(7.206894, 7.046399)
+shape = SubResource("CircleShape2D_mdfa3")

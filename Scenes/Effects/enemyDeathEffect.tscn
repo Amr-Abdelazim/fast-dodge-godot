@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://b4yis28bp7vui"]
+
+[ext_resource type="Script" uid="uid://dc86o1nrd1t07" path="res://Scripts/dash_effect.gd" id="1_4xqve"]
+[ext_resource type="Texture2D" uid="uid://cr5h8tkdky8xk" path="res://assets/enemyDeacthEffect/frame_001.png" id="2_f634k"]
+[ext_resource type="Texture2D" uid="uid://cl1b0ceqkkt7q" path="res://assets/enemyDeacthEffect/frame_002.png" id="3_0rm6n"]
+[ext_resource type="Texture2D" uid="uid://bteaxt6e5n8d4" path="res://assets/enemyDeacthEffect/frame_003.png" id="4_svuqi"]
+[ext_resource type="Texture2D" uid="uid://di5rjc40is5uv" path="res://assets/enemyDeacthEffect/frame_004.png" id="5_laft1"]
+[ext_resource type="Texture2D" uid="uid://b8uq8vmwdcvcn" path="res://assets/enemyDeacthEffect/frame_005.png" id="6_l2tpk"]
+[ext_resource type="Texture2D" uid="uid://bxvoqacecsiti" path="res://assets/enemyDeacthEffect/frame_006.png" id="7_oqati"]
+[ext_resource type="Texture2D" uid="uid://bblgvaaa5x5je" path="res://assets/enemyDeacthEffect/frame_007.png" id="8_qm4s8"]
+[ext_resource type="Texture2D" uid="uid://dqeoo3den6ud6" path="res://assets/enemyDeacthEffect/frame_008.png" id="9_2pctw"]
+[ext_resource type="Texture2D" uid="uid://dl6mdg8nac1rr" path="res://assets/enemyDeacthEffect/frame_009.png" id="10_n66vu"]
+[ext_resource type="Texture2D" uid="uid://bc0sbb45ty3bw" path="res://assets/enemyDeacthEffect/frame_010.png" id="11_vaiqq"]
+[ext_resource type="Texture2D" uid="uid://b50lm2nnjfxcs" path="res://assets/enemyDeacthEffect/frame_011.png" id="12_kitj1"]
+[ext_resource type="Texture2D" uid="uid://du2hrm2pyrfd7" path="res://assets/enemyDeacthEffect/frame_012.png" id="13_w5e17"]
+[ext_resource type="Texture2D" uid="uid://dur53veeu1gxw" path="res://assets/enemyDeacthEffect/frame_013.png" id="14_o0iaw"]
+[ext_resource type="Texture2D" uid="uid://bin1v7hhu5i8j" path="res://assets/enemyDeacthEffect/frame_014.png" id="15_caqwo"]
+[ext_resource type="Texture2D" uid="uid://be8k5hra2otuv" path="res://assets/enemyDeacthEffect/frame_015.png" id="16_ieiim"]
+[ext_resource type="Texture2D" uid="uid://vo1a17o0f23k" path="res://assets/enemyDeacthEffect/frame_016.png" id="17_dc80s"]
+[ext_resource type="Texture2D" uid="uid://c6dcghavyo6o2" path="res://assets/enemyDeacthEffect/frame_017.png" id="18_0cdjc"]
+[ext_resource type="Texture2D" uid="uid://coddg1gr7ll3u" path="res://assets/enemyDeacthEffect/frame_018.png" id="19_rntgp"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4o5r5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_f634k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0rm6n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_svuqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_laft1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l2tpk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_oqati")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_qm4s8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_2pctw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_n66vu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vaiqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kitj1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_w5e17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_o0iaw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_caqwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ieiim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_dc80s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_0cdjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_rntgp")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="EnemyDeathEffect" type="Node2D" unique_id=735641240]
+script = ExtResource("1_4xqve")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1868065861]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_4o5r5")
+frame_progress = 0.08325203

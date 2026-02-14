@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://6m3044cucjto"]
+
+[ext_resource type="Texture2D" uid="uid://rd6pwwmwqdla" path="res://assets/2D_Space_Shooter_3.0_Free_1.3/Export/Base/Small/Boss_1_B_Small.png" id="1_5odvm"]
+[ext_resource type="Shader" uid="uid://dwyi2ta0o3xwl" path="res://Scenes/enemy3.gdshader" id="1_aynp6"]
+[ext_resource type="Script" uid="uid://l3n88m2t38rm" path="res://Scripts/enemy2.gd" id="1_g6ed3"]
+[ext_resource type="PackedScene" uid="uid://b4yis28bp7vui" path="res://Scenes/Effects/enemyDeathEffect.tscn" id="2_k6nad"]
+[ext_resource type="PackedScene" uid="uid://d0c0nge2h8lt2" path="res://Scenes/BlueCoin.tscn" id="3_2arym"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_aynp6"]
+shader = ExtResource("1_aynp6")
+shader_parameter/flash_amount = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g6ed3"]
+radius = 101.8332
+
+[node name="Area2D" type="Area2D" unique_id=1342571123 groups=["enemy"]]
+scale = Vector2(0.65622944, 0.60852253)
+script = ExtResource("1_g6ed3")
+DeathEffect = ExtResource("2_k6nad")
+Coin = ExtResource("3_2arym")
+score_value = 30
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1836278430 groups=["enemy"]]
+material = SubResource("ShaderMaterial_aynp6")
+texture = ExtResource("1_5odvm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=316816839]
+shape = SubResource("CircleShape2D_g6ed3")

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bqas6hpapmwrj"]
+
+[ext_resource type="Script" uid="uid://dv7k2dxvxqnqx" path="res://playing_root.gd" id="1_bfp7i"]
+[ext_resource type="PackedScene" uid="uid://c6c5ml1v28ab1" path="res://Scenes/Player.tscn" id="2_nyyco"]
+[ext_resource type="PackedScene" uid="uid://b215tr18pj4gj" path="res://Scenes/Effects/dashEffect.tscn" id="3_80cm6"]
+[ext_resource type="PackedScene" uid="uid://c47yosrtff6uh" path="res://Scenes/SpawnManager.tscn" id="4_vjbqi"]
+[ext_resource type="PackedScene" uid="uid://cbhmpbuhwoxlu" path="res://Scenes/enemy.tscn" id="5_cyk6w"]
+[ext_resource type="PackedScene" uid="uid://6m3044cucjto" path="res://Scenes/enemy2.tscn" id="6_d8cb8"]
+[ext_resource type="PackedScene" uid="uid://bqohuxaf3mn7h" path="res://Scenes/enemy3.tscn" id="7_il6an"]
+[ext_resource type="PackedScene" uid="uid://6yqghh5tkjd4" path="res://Scenes/PlayerControls.tscn" id="8_cu6vq"]
+
+[node name="PlayingRoot" type="Node" unique_id=1472506438]
+script = ExtResource("1_bfp7i")
+
+[node name="CharacterBody2D" parent="." unique_id=497496282 instance=ExtResource("2_nyyco")]
+position = Vector2(530, 1483)
+DashEffect = ExtResource("3_80cm6")
+
+[node name="SpawnManager" parent="." unique_id=561825946 instance=ExtResource("4_vjbqi")]
+Enemy = Array[PackedScene]([ExtResource("5_cyk6w"), ExtResource("6_d8cb8"), ExtResource("7_il6an")])
+
+[node name="PlayerControls" parent="." unique_id=870765997 instance=ExtResource("8_cu6vq")]

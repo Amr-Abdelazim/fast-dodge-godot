@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://b215tr18pj4gj"]
+
+[ext_resource type="Texture2D" uid="uid://6m8gv5xta5e7" path="res://assets/dashEffect/frame_001.png" id="1_eod5e"]
+[ext_resource type="Script" uid="uid://dc86o1nrd1t07" path="res://Scripts/dash_effect.gd" id="1_uhvjh"]
+[ext_resource type="Texture2D" uid="uid://bdsluspxt00yk" path="res://assets/dashEffect/frame_002.png" id="2_uhvjh"]
+[ext_resource type="Texture2D" uid="uid://b3ga1iaie76jn" path="res://assets/dashEffect/frame_003.png" id="3_hpg8n"]
+[ext_resource type="Texture2D" uid="uid://bgchcwmioxvyx" path="res://assets/dashEffect/frame_004.png" id="4_xtrft"]
+[ext_resource type="Texture2D" uid="uid://obfymc0h7ph3" path="res://assets/dashEffect/frame_005.png" id="5_uwoph"]
+[ext_resource type="Texture2D" uid="uid://d3tmamp6g3sxw" path="res://assets/dashEffect/frame_006.png" id="6_fkl2s"]
+[ext_resource type="Texture2D" uid="uid://b4hrk4hxjoarj" path="res://assets/dashEffect/frame_007.png" id="7_salnu"]
+[ext_resource type="Texture2D" uid="uid://bcpnfcgu8fgu2" path="res://assets/dashEffect/frame_008.png" id="8_2mkio"]
+[ext_resource type="Texture2D" uid="uid://xos6d7tll38q" path="res://assets/dashEffect/frame_009.png" id="9_soj70"]
+[ext_resource type="Texture2D" uid="uid://cu4yuf16b4ndc" path="res://assets/dashEffect/frame_010.png" id="10_6tk7t"]
+[ext_resource type="Texture2D" uid="uid://b4pnmit51amea" path="res://assets/dashEffect/frame_011.png" id="11_hpckd"]
+[ext_resource type="Texture2D" uid="uid://crcen4rq2h1kd" path="res://assets/dashEffect/frame_012.png" id="12_fr5mv"]
+[ext_resource type="Texture2D" uid="uid://bdjaa3jjfcbyw" path="res://assets/dashEffect/frame_013.png" id="13_xmsof"]
+[ext_resource type="Texture2D" uid="uid://2sh0ykl3ul7q" path="res://assets/dashEffect/frame_014.png" id="14_f6pct"]
+[ext_resource type="Texture2D" uid="uid://cmsifoxm7e6ap" path="res://assets/dashEffect/frame_015.png" id="15_vbgts"]
+[ext_resource type="Texture2D" uid="uid://bm2rp4ug34dtt" path="res://assets/dashEffect/frame_016.png" id="16_lfhy7"]
+[ext_resource type="Texture2D" uid="uid://b0qv0oiaao2yw" path="res://assets/dashEffect/frame_017.png" id="17_b2gsm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u3k5k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_eod5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_uhvjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hpg8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xtrft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uwoph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_fkl2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_salnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2mkio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_soj70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6tk7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hpckd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_fr5mv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xmsof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_f6pct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_vbgts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lfhy7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_b2gsm")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1908795338]
+script = ExtResource("1_uhvjh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1680454254]
+scale = Vector2(0.1, 0.1)
+sprite_frames = SubResource("SpriteFrames_u3k5k")
+frame = 7
+frame_progress = 0.6251805
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

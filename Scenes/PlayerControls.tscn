@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://6yqghh5tkjd4"]
+
+[ext_resource type="Script" uid="uid://hnedpnmjoqmx" path="res://Scripts/layout.gd" id="1_47fyb"]
+[ext_resource type="Texture2D" uid="uid://duccgvapwd7gr" path="res://assets/Icons/ArrowsLeft2.png" id="1_hlrrj"]
+[ext_resource type="Texture2D" uid="uid://w77qmsnbkkkg" path="res://assets/Icons/Icon01.png" id="3_5estl"]
+[ext_resource type="Texture2D" uid="uid://d3atig6t1y2h8" path="res://assets/Icons/ArrowsRight2.png" id="4_ttnc5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
+size = Vector2(427.66666, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_47fyb"]
+size = Vector2(427.66666, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(427.66666, 300)
+
+[node name="PlayerControls" type="CanvasLayer" unique_id=870765997]
+follow_viewport_enabled = true
+script = ExtResource("1_47fyb")
+
+[node name="LeftBtn" type="Node2D" parent="." unique_id=209722662]
+position = Vector2(213.83333, 637)
+
+[node name="Sprite2D" type="Sprite2D" parent="LeftBtn" unique_id=2085228193]
+texture = ExtResource("1_hlrrj")
+
+[node name="Touch" type="TouchScreenButton" parent="LeftBtn" unique_id=938289039]
+shape = SubResource("RectangleShape2D_ig7tw")
+action = "player_move_left"
+
+[node name="ShootBtn" type="Node2D" parent="." unique_id=873278524]
+position = Vector2(641.5, 637)
+
+[node name="Sprite2D" type="Sprite2D" parent="ShootBtn" unique_id=1000690783]
+texture = ExtResource("3_5estl")
+
+[node name="Touch" type="TouchScreenButton" parent="ShootBtn" unique_id=421543163]
+shape = SubResource("RectangleShape2D_47fyb")
+action = "player_shoot"
+
+[node name="RightBtn" type="Node2D" parent="." unique_id=759467899]
+position = Vector2(1069.1666, 637)
+
+[node name="Sprite2D" type="Sprite2D" parent="RightBtn" unique_id=1615038888]
+texture = ExtResource("4_ttnc5")
+
+[node name="Touch" type="TouchScreenButton" parent="RightBtn" unique_id=531450797]
+shape = SubResource("RectangleShape2D_h2yge")
+action = "player_move_right"

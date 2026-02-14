@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dsut4tjpo76xv"]
+
+[ext_resource type="Script" uid="uid://7qrsi40pvm3r" path="res://Scripts/parallax_background.gd" id="1_si5dj"]
+[ext_resource type="Texture2D" uid="uid://b615r7laesdbm" path="res://assets/backgrounds 1024x1024/Purple Nebula/Purple Nebula 2 - 1024x1024.png" id="2_si5dj"]
+[ext_resource type="Texture2D" uid="uid://dr4pumxeent3n" path="res://assets/backgrounds 1024x1024/spr_stars01.png" id="3_6h8ff"]
+[ext_resource type="Texture2D" uid="uid://bud7gpgi5xrgl" path="res://assets/backgrounds 1024x1024/spr_stars02.png" id="4_2pwms"]
+[ext_resource type="Texture2D" uid="uid://bjry87v35uild" path="res://assets/window-line/frame_072.png" id="5_haapo"]
+[ext_resource type="Texture2D" uid="uid://dg5turn28ejby" path="res://assets/window-line/frame_080.png" id="6_8lfqf"]
+[ext_resource type="Texture2D" uid="uid://y75t8kyeh2i4" path="res://assets/window-line/frame_088.png" id="7_6sdse"]
+[ext_resource type="Texture2D" uid="uid://37vo1hu3vek" path="res://assets/window-line/frame_096.png" id="8_stt5h"]
+[ext_resource type="Texture2D" uid="uid://1re5td2m1pck" path="res://assets/window-line/frame_104.png" id="9_ttylo"]
+[ext_resource type="Texture2D" uid="uid://cv5hukxgelaws" path="res://assets/window-line/frame_112.png" id="10_vdor4"]
+[ext_resource type="Texture2D" uid="uid://4ebhtixrggpf" path="res://assets/window-line/frame_120.png" id="11_5k2te"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wcaio"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_haapo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8lfqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6sdse")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_stt5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ttylo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vdor4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5k2te")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="ParallaxBackground" type="ParallaxBackground" unique_id=1969019308]
+script = ExtResource("1_si5dj")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1066544863]
+motion_mirroring = Vector2(0, 2048)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=1689228466]
+position = Vector2(513.00006, 918)
+scale = Vector2(2, 2)
+texture = ExtResource("2_si5dj")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=113127510]
+motion_scale = Vector2(1.5, 1.5)
+motion_mirroring = Vector2(0, 2560)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=342706619]
+position = Vector2(513.00006, 918)
+scale = Vector2(2, 1)
+texture = ExtResource("3_6h8ff")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=249770917]
+motion_scale = Vector2(2, 2)
+motion_mirroring = Vector2(0, 2560)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=38770729]
+position = Vector2(513.00006, 918)
+scale = Vector2(2, 1)
+texture = ExtResource("4_2pwms")
+
+[node name="rightLine" type="AnimatedSprite2D" parent="." unique_id=2008977841]
+position = Vector2(752, 975.00006)
+rotation = 1.5707964
+scale = Vector2(1.5341825, 0.4529335)
+sprite_frames = SubResource("SpriteFrames_wcaio")
+autoplay = "default"
+frame_progress = 0.54885334
+
+[node name="leftLine" type="AnimatedSprite2D" parent="." unique_id=631067898]
+position = Vector2(316, 975)
+rotation = 1.5707964
+scale = Vector2(1.5341825, 0.4529335)
+sprite_frames = SubResource("SpriteFrames_wcaio")
+autoplay = "default"
+frame_progress = 0.90032804

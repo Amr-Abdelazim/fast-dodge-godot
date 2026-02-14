@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c47yosrtff6uh"]
+
+[ext_resource type="Script" uid="uid://qb32614siuj7" path="res://Scripts/spawn_manager.gd" id="1_fvypd"]
+
+[node name="SpawnManager" type="Node2D" unique_id=561825946]
+script = ExtResource("1_fvypd")

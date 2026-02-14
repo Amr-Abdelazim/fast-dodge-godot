@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://ch4uwnu1jbjgj"]
+
+[ext_resource type="Texture2D" uid="uid://br217j5a1g8g0" path="res://assets/Icons/Icon33.png" id="1_5wsvm"]
+[ext_resource type="Theme" uid="uid://bas451mevsgwe" path="res://MyTheme.tres" id="1_i2xx2"]
+[ext_resource type="Script" uid="uid://opqijev24ec3" path="res://Scenes/UI/main_menu.gd" id="2_o14dv"]
+
+[sub_resource type="FontFile" id="FontFile_5wsvm"]
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/32/0/ascent = 0.0
+cache/0/32/0/descent = 0.0
+cache/0/32/0/underline_position = 0.0
+cache/0/32/0/underline_thickness = 0.0
+cache/0/32/0/scale = 1.0
+cache/0/48/0/ascent = 0.0
+cache/0/48/0/descent = 0.0
+cache/0/48/0/underline_position = 0.0
+cache/0/48/0/underline_thickness = 0.0
+cache/0/48/0/scale = 1.0
+cache/0/17/0/ascent = 0.0
+cache/0/17/0/descent = 0.0
+cache/0/17/0/underline_position = 0.0
+cache/0/17/0/underline_thickness = 0.0
+cache/0/17/0/scale = 1.0
+cache/0/34/0/ascent = 0.0
+cache/0/34/0/descent = 0.0
+cache/0/34/0/underline_position = 0.0
+cache/0/34/0/underline_thickness = 0.0
+cache/0/34/0/scale = 1.0
+cache/0/55/0/ascent = 0.0
+cache/0/55/0/descent = 0.0
+cache/0/55/0/underline_position = 0.0
+cache/0/55/0/underline_thickness = 0.0
+cache/0/55/0/scale = 1.0
+
+[sub_resource type="Theme" id="Theme_i2xx2"]
+default_font = SubResource("FontFile_5wsvm")
+default_font_size = 32
+
+[node name="Control" type="Control" unique_id=1108099888]
+layout_direction = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_i2xx2")
+script = ExtResource("2_o14dv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=189248747]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -322.0
+offset_top = -7.0
+offset_right = 289.0
+offset_bottom = 731.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="PlayBtn" type="Button" parent="VBoxContainer" unique_id=819085667]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 48
+text = "Play"
+
+[node name="space1" type="Control" parent="VBoxContainer" unique_id=490973673]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="ShopBtn" type="Button" parent="VBoxContainer" unique_id=773376218]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 48
+text = "Shop"
+
+[node name="space2" type="Control" parent="VBoxContainer" unique_id=775137646]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="ExitBtn" type="Button" parent="VBoxContainer" unique_id=1316995261]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_i2xx2")
+theme_override_font_sizes/font_size = 48
+text = "Exit"
+icon = ExtResource("1_5wsvm")
+
+[connection signal="pressed" from="VBoxContainer/PlayBtn" to="." method="_on_play_btn_pressed"]

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://d0c0nge2h8lt2"]
+
+[ext_resource type="Script" uid="uid://cwdbpnjdq2oof" path="res://Scripts/blue_coin.gd" id="1_1xtjw"]
+[ext_resource type="Texture2D" uid="uid://b4v7n7v350u2s" path="res://assets/BlueCoin/blue_crystal_0000.png" id="1_4wm20"]
+[ext_resource type="Texture2D" uid="uid://uwt0gtmxhy83" path="res://assets/BlueCoin/blue_crystal_0001.png" id="2_1xtjw"]
+[ext_resource type="Texture2D" uid="uid://cg5rhp0hov1ss" path="res://assets/BlueCoin/blue_crystal_0002.png" id="3_ong7x"]
+[ext_resource type="Texture2D" uid="uid://cqbghgs7kvrj0" path="res://assets/BlueCoin/blue_crystal_0003.png" id="4_n5k4k"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lybho"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4wm20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1xtjw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ong7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_n5k4k")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_juhr5"]
+
+[node name="Area2D" type="Area2D" unique_id=1297307937]
+script = ExtResource("1_1xtjw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=638372755]
+sprite_frames = SubResource("SpriteFrames_lybho")
+autoplay = "default"
+frame_progress = 0.56450236
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2131260202]
+scale = Vector2(1.3552574, 2.7926097)
+shape = SubResource("CircleShape2D_juhr5")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
